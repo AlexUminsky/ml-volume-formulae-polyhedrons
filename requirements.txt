@@ -1,0 +1,13 @@
+# Pinned runtime requirements for reproducible experiments.
+# Regenerate with:
+#   pip-compile --resolver=backtracking --output-file=requirements.txt pyproject.toml
+# Until pip-tools is adopted, these pins mirror the pyenv data-analysis venv
+# (Python 3.11.8) that Master ZX uses as the canonical research environment.
+numpy==1.26.4
+scipy==1.16.2
+scikit-learn==1.7.2
+pandas==1.5.1
+matplotlib==3.10.7
+seaborn==0.13.2
+xgboost==3.1.1
+lightgbm==4.6.0

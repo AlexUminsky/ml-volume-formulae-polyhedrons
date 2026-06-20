@@ -1,0 +1,17 @@
+Exact formula check for skew axisymmetric octahedra
+n: 5000
+
+max absolute error: 3.492459654808e-10
+mean absolute error: 5.367415245594e-12
+median absolute error: 2.842170943040e-13
+
+max relative error: 3.002412946094e-15
+mean relative error: 3.397142912333e-16
+median relative error: 2.545929084798e-16
+
+First 5 comparisons:
+0: convex_hull=51203.208400815645, formula=51203.208400815667, abs_error=2.182787284255e-11
+1: convex_hull=22567.895740652020, formula=22567.895740652017, abs_error=3.637978807092e-12
+2: convex_hull=9967.137279504690, formula=9967.137279504690, abs_error=0.000000000000e+00
+3: convex_hull=209911.265853873309, formula=209911.265853873279, abs_error=2.910383045673e-11
+4: convex_hull=3298.553710951147, formula=3298.553710951150, abs_error=2.728484105319e-12

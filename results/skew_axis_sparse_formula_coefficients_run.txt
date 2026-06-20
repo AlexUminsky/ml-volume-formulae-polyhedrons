@@ -1,0 +1,41 @@
+/Users/alexander/course_polyhedra/TetraOctaLasso/.venv/lib/python3.13/site-packages/sklearn/linear_model/_base.py:297: RuntimeWarning: divide by zero encountered in matmul
+  return X @ coef_ + self.intercept_
+/Users/alexander/course_polyhedra/TetraOctaLasso/.venv/lib/python3.13/site-packages/sklearn/linear_model/_base.py:297: RuntimeWarning: overflow encountered in matmul
+  return X @ coef_ + self.intercept_
+/Users/alexander/course_polyhedra/TetraOctaLasso/.venv/lib/python3.13/site-packages/sklearn/linear_model/_base.py:297: RuntimeWarning: invalid value encountered in matmul
+  return X @ coef_ + self.intercept_
+Model quality:
+{'r2': 0.9999981366677497, 'mae': 20.121728510116323, 'rmse': 54.66626508630581, 'rel_err_median': 0.0011657927023480262, 'rel_err_max': 0.029402519620530164, 'rel_err_p99': 0.01371366638285115, 'rel_err_median_head': 0.001119063462890386, 'rel_err_max_head': 0.029402519620530164, 'rel_err_p99_head': 0.013749129453309623}
+
+Non-zero coefficients: 27 / 680
+Saved csv to: results/skew_axis_sparse_formula_coefficients.csv
+Saved txt to: results/skew_axis_sparse_formula_coefficients.txt
+
+Selected terms:
+ 606 |  9.303287791281e-02 | l9^2 * l10^2 * d1^2
+ 674 |  1.503044078868e-02 | d1^2 * d2^2 * d3^2
+ 611 |  7.629488872566e-03 | l9^2 * l11^2 * d1^2
+ 675 | -6.289378348921e-03 | d1^2 * d3^2 * d3^2
+ 673 | -6.285797997677e-03 | d1^2 * d2^2 * d2^2
+ 636 |  2.809677721622e-03 | l10^2 * l12^2 * d1^2
+ 651 |  2.202702192001e-03 | l11^2 * l12^2 * d1^2
+ 627 | -1.554382207028e-03 | l10^2 * l10^2 * d1^2
+ 615 | -1.345646790030e-03 | l9^2 * l12^2 * d1^2
+ 661 | -9.884460445123e-04 | l12^2 * l12^2 * d1^2
+ 647 | -6.930241330957e-04 | l11^2 * l11^2 * d1^2
+ 630 | -1.020492995394e-04 | l10^2 * l11^2 * l11^2
+ 632 | -7.253154505456e-05 | l10^2 * l11^2 * d1^2
+ 660 | -5.349205013628e-05 | l12^2 * l12^2 * l12^2
+ 677 |  4.330229269655e-05 | d2^2 * d2^2 * d3^2
+ 614 | -3.740447573754e-05 | l9^2 * l12^2 * l12^2
+ 608 |  2.984840201033e-05 | l9^2 * l10^2 * d3^2
+ 678 |  1.522667691916e-05 | d2^2 * d3^2 * d3^2
+ 676 | -8.197154315770e-06 | d2^2 * d2^2 * d2^2
+ 679 | -3.914225399557e-06 | d3^2 * d3^2 * d3^2
+ 596 | -3.580704565028e-06 | l9^2 * l9^2 * l9^2
+ 670 | -3.491060739303e-06 | d1^2 * d1^2 * d1^2
+ 624 | -1.877961491142e-06 | l10^2 * l10^2 * l10^2
+ 645 | -2.010468260486e-07 | l11^2 * l11^2 * l11^2
+ 600 | -1.023129737009e-07 | l9^2 * l9^2 * d1^2
+ 599 | -4.060180907959e-11 | l9^2 * l9^2 * l12^2
+ 625 | -2.084987797896e-11 | l10^2 * l10^2 * l11^2

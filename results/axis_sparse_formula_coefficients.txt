@@ -1,0 +1,22 @@
+/Users/alexander/course_polyhedra/TetraOctaLasso/.venv/lib/python3.13/site-packages/sklearn/linear_model/_base.py:297: RuntimeWarning: divide by zero encountered in matmul
+  return X @ coef_ + self.intercept_
+/Users/alexander/course_polyhedra/TetraOctaLasso/.venv/lib/python3.13/site-packages/sklearn/linear_model/_base.py:297: RuntimeWarning: overflow encountered in matmul
+  return X @ coef_ + self.intercept_
+/Users/alexander/course_polyhedra/TetraOctaLasso/.venv/lib/python3.13/site-packages/sklearn/linear_model/_base.py:297: RuntimeWarning: invalid value encountered in matmul
+  return X @ coef_ + self.intercept_
+Model quality:
+{'r2': 0.9999998830999384, 'mae': 6.693280666678578, 'rmse': 19.58068958675937, 'rel_err_median': 0.00020678023363780907, 'rel_err_max': 0.01878024369519553, 'rel_err_p99': 0.003092676645711925, 'rel_err_median_head': 0.00020495875446311165, 'rel_err_max_head': 0.004815831777761501, 'rel_err_p99_head': 0.0028349103826761095}
+
+Non-zero coefficients: 9 / 680
+Saved to: results/axis_sparse_formula_coefficients.csv
+
+Selected terms:
+ 674 |  2.773855602382e-02 | d1^2 * d2^2 * d3^2
+ 669 |  4.484474984951e-05 | l12^2 * d3^2 * d3^2
+ 675 |  1.883113886789e-05 | d1^2 * d3^2 * d3^2
+ 679 | -1.624160692629e-05 | d3^2 * d3^2 * d3^2
+ 623 | -1.115377966747e-05 | l9^2 * d3^2 * d3^2
+ 678 |  7.359614895413e-06 | d2^2 * d3^2 * d3^2
+ 673 |  7.273220521928e-06 | d1^2 * d2^2 * d2^2
+ 671 |  1.110127275500e-06 | d1^2 * d1^2 * d2^2
+ 644 | -9.360447985523e-07 | l10^2 * d3^2 * d3^2

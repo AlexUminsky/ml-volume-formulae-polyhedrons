@@ -1,0 +1,103 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "polytopes"
+version = "0.0.0"
+description = "Statistical learning for Sabitov volume polynomials of R^3 polyhedra."
+readme = { text = "See INDEX.md, PLANS.md, PROGRESS.md in the repository root.", content-type = "text/plain" }
+requires-python = ">=3.11"
+license = { text = "Proprietary — research-only until publication" }
+authors = [
+    { name = "Master ZX" },
+]
+keywords = ["polytopes", "sabitov", "elasticnet", "volume-polynomial", "discrete-geometry"]
+classifiers = [
+    "Private :: Do Not Upload",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = [
+    "numpy>=1.26,<2.3",
+    "scipy>=1.11",
+    "scikit-learn>=1.4",
+    "pandas>=1.5",
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    "xgboost>=2.0",
+    "lightgbm>=4.0",
+]
+
+[project.scripts]
+polytopes-tetra = "polytopes.experiments.tetrahedron:main"
+polytopes-octa = "polytopes.experiments.octahedron:main"
+polytopes-steffen = "polytopes.experiments.steffen:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/polytopes"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "src/polytopes",
+    "pyproject.toml",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "INDEX.md",
+    "PLANS.md",
+    "PROGRESS.md",
+    "Linus.md",
+]
+
+# ------------------------------------------------------------------
+# Tooling configuration
+# ------------------------------------------------------------------
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src"]
+
+[tool.ruff.lint]
+select = [
+    "E", "F", "W",   # pycodestyle + pyflakes
+    "I",             # isort
+    "B",             # bugbear
+    "UP",            # pyupgrade
+    "N",             # pep8-naming
+    "SIM",           # simplify
+    "RUF",           # ruff-specific
+    "NPY",           # numpy idioms
+]
+ignore = [
+    "E501",          # line length handled by formatter
+    "N803",          # allow math-style argument names (X, y)
+    "N806",          # allow math-style variable names inside functions
+    "RUF001",        # allow ambiguous Unicode in identifiers (math notation)
+    "RUF002",        # allow ambiguous Unicode in docstrings (×, –, ≤, etc.)
+    "RUF003",        # allow ambiguous Unicode in comments
+]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_unused_ignores = true
+warn_redundant_casts = true
+show_error_codes = true
+files = ["src/polytopes"]
+
+[[tool.mypy.overrides]]
+module = [
+    "lightgbm.*",
+    "xgboost.*",
+    "scipy.*",
+    "sklearn.*",
+    "seaborn.*",
+    "matplotlib.*",
+    "pandas.*",
+]
+ignore_missing_imports = true
